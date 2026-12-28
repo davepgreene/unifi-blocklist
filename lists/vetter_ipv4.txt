@@ -1,7 +1,7 @@
-; CINS Army List 2026-12-28 - 
+; Vetter IP Blocklist 2026-12-28 - 
 ; https://vetter.sh/lists/vetter-all-7d.v4.txt
-; Last-Modified: Mon, 28 Dec 2026 02:15:14 UTC
-; Expires: Tue, 29 Dec 2026 04:15:14 UTC
+; Last-Modified: Mon, 28 Dec 2026 02:29:09 UTC
+; Expires: Tue, 29 Dec 2026 04:29:09 UTC
 45.198.224.125
 195.178.110.204
 172.110.223.81

@@ -1,7 +1,7 @@
-; CINS Army List 2026-12-28 - 
+; Vetter IP Blocklist 2026-12-28 - 
 ; https://vetter.sh/lists/vetter-all-7d.v6.txt
-; Last-Modified: Mon, 28 Dec 2026 02:15:15 UTC
-; Expires: Tue, 29 Dec 2026 04:15:15 UTC
+; Last-Modified: Mon, 28 Dec 2026 02:29:10 UTC
+; Expires: Tue, 29 Dec 2026 04:29:10 UTC
 2001:2042:5c04:6100:78c1:1ca1:eb96:bb02
 2001:2042:5c04:6100:d0e:3c3a:b92d:16cd
 2001:2042:5c04:6100:8530:6e42:55b9:f847
