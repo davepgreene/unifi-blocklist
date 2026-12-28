@@ -141,7 +141,7 @@ func GetSpamhaus(url string) (*BlockList, error) {
 		if err := json.Unmarshal([]byte(r), &record); err != nil {
 			return nil, err
 		}
-		ret = append(ret, fmt.Sprintf("%s ; %s", record.CIDR, record.SBLID))
+		ret = append(ret, record.CIDR)
 	}
 
 	return &BlockList{
