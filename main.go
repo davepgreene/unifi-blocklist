@@ -276,7 +276,6 @@ func main() {
 		slog.Info("Writing list", "filename", bl.Metadata.Filename, "type", bl.Metadata.Type)
 		if err := bl.WriteFile(ListsDir); err != nil {
 			slog.Error("Error writing list", "error", err, "filename", bl.Metadata.Filename, "type", bl.Metadata.Type)
-			panic(err)
 		}
 	}
 }
