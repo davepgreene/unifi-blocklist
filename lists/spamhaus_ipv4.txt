@@ -1,7 +1,7 @@
-; Spamhaus DROP List 2026-12-29 - (c) 2026 The Spamhaus Project SLU
+; Spamhaus DROP List 2026-12-30 - (c) 2026 The Spamhaus Project SLU
 ; https://www.spamhaus.org/drop/drop_v4.json
-; Last-Modified: Tue, 29 Dec 2026 05:56:44 UTC
-; Expires: Wed, 30 Dec 2026 07:56:44 UTC
+; Last-Modified: Wed, 30 Dec 2026 04:56:44 UTC
+; Expires: Thu, 31 Dec 2026 06:56:44 UTC
 1.10.16.0/20
 1.19.0.0/16
 1.32.128.0/18
